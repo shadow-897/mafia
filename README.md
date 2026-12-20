@@ -1,4 +1,4 @@
-# MAFIA — Noir UI prototype
+# MAFIA
 
 A premium minimalist React/Vite frontend prototype for an 8-player social deduction game.
 
